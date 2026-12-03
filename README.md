@@ -58,7 +58,7 @@ I'm continuously developing my practical skills and looking forward to gaining p
 ### &#x20;Let's Connect!
 
 - GitHub: [https://github.com/farihaxoxo](https://github.com/farihaxoxo)
-- LinkedIn:  [https://www.linkedin.com/in/fariha-chowdhury](https://www.linkedin.com/in/fariha-chowdhury)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/fariha-chowdhury-b11a89218/)
 
 ---
 
